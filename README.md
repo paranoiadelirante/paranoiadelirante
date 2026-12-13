@@ -1,16 +1,13 @@
-## Hi there 👋
+# Olá, eu sou o Jessey 👋
 
-<!--
-**paranoiadelirante/paranoiadelirante** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Brazilian builder exploring Web3 with AI agents and onchain data.
 
-Here are some ideas to get you started:
+## Now building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[PoolGuard](https://github.com/paranoiadelirante/poolguard)** — an autonomous risk-scout agent for Solana's long-tail DEX pools, powered by CoinGecko onchain data. It scores every trending and newly created pool from 0 (healthier) to 100 (extreme risk) and explains why, in English and Portuguese. Read-only: no custody, no orders. Built for the Superteam x CoinGecko Long Tail Hackathon.
+
+## Interests
+
+- AI agents that monitor onchain markets
+- Solana, Hyperliquid and DeFi tooling in Portuguese
+- Hackathons, bounties and building in public
